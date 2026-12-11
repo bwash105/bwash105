@@ -24,7 +24,7 @@ Scans an AWS account for 20 misconfigurations mapped to CIS AWS benchmarks, rank
 <p>
 <img src="icons/claude.svg" alt="Claude" height="32">&nbsp;&nbsp;
 <img src="icons/python.svg" alt="Python" height="32">&nbsp;&nbsp;
-<img src="icons/aws.svg" alt="AWS" height="32">&nbsp;&nbsp;
+<img src="icons/aws.svg#gh-light-mode-only" alt="AWS" height="32"><img src="icons/aws-light.svg#gh-dark-mode-only" alt="AWS" height="32">&nbsp;&nbsp;
 <img src="icons/google-cloud.svg" alt="Google Cloud" height="32">&nbsp;&nbsp;
 <img src="icons/docker.svg" alt="Docker" height="32">&nbsp;&nbsp;
 <img src="icons/kubernetes.svg" alt="Kubernetes" height="32">&nbsp;&nbsp;
